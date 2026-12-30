@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+
+# Data and results
+data/
+logs/
+result/
+results/
+datasets/
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+
+# Archives
+*.zip
+*.npz
+*.npy
+
+# IDE and secrets
+.vscode/
+.idea/
+.env
+.env.*
+Thumbs.db
